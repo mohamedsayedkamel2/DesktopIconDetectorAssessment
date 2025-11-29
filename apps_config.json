@@ -1,0 +1,16 @@
+{
+  "notepad": {
+    "template_path": "notepad_icon.png",
+    "ocr_keywords": ["notepad", "notepad.exe"],
+    "window_title": "Notepad",
+    "is_text_app": true,
+    "filename_template": "post_{id}.txt",
+    "text_format": "Title: {title}\n\n{body}"
+  },
+  "mongodb": {
+    "template_path": "Mongos.png",
+    "ocr_keywords": ["MongoDB", "mongodb"],
+    "window_title": "MongoDB",
+    "is_text_app": false
+  }
+}
